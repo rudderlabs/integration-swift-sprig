@@ -69,17 +69,17 @@
   "fileHashes": {
     ".github/CODEOWNERS": "b6186d483919a45be6dd29537a58adc1a5a34338ab74fcf6e9985506c18eb025",
     ".gitignore": "6c3f21e0d020c2a3887f176d7d69e0e6456e31888e053bf9dd5d1c5c78972aeb",
-    "CHANGELOG.md": "a7e3ea1a7ecc77daccaf16cbf35c18371b4fb13b39220a59ce9595e3a7412b0d",
+    "CHANGELOG.md": "5dc951f7d80aea34f04449f39674b953a37903fe12dba8dd4a8d6ef99b90fcdf",
     "CONTRIBUTING.md": "16cc37a206bc8ff87fd01913e4f94e45c254beb5b3b3602e791a8ee0014f87ae",
     "LICENSE": "130c075edb106634e90df2eb62cba8f7a3cb2c0e8ccec39cb168fc649684205d",
     "Package.swift": "66002c91202bb68b25520efa51b42b2b93e16e1b624acd6eac614805df59355e",
-    "README.md": "ac5ca8d4144f334289b39ff9ffbfdb9829570d8d7455b489a944d49aeb6b02b9",
-    "Sources/RudderIntegrationSprig/ObjCSprigIntegration.swift": "f0bb74e92c8553b19405fcf89096899038a74eafb439902404bd9fb2ad53d82a",
+    "README.md": "750e38b6b68a6aae78e2008a74329de2d7925d87962e785099b58623e19222ce",
+    "Sources/RudderIntegrationSprig/ObjCSprigIntegration.swift": "89f0ca0968faa20b1864a4c1055de9095fd4b4cac9e06a6a7fc34176078121f9",
     "Sources/RudderIntegrationSprig/SprigAdapter.swift": "4e0c62b74dc5016851e90edecf4358b6f0250a32f2edcef63f5808bd498a1764",
-    "Sources/RudderIntegrationSprig/SprigIntegration.swift": "7ec4e350e7c822a41b70fe4e66063fe550bc726c5db577e194f5b2e8ff245eea",
+    "Sources/RudderIntegrationSprig/SprigIntegration.swift": "6821862ca5327966e6f6f9c646a90bc01c9e5cfec83eb8846448af7b90ea31b4",
     "Sources/RudderIntegrationSprig/SprigUtils.swift": "3834650f968d6f7844b79c70fb8f439046e73a4523cd5949df61d38b81382435",
-    "Sources/RudderIntegrationSprig/Version.swift": "2b1d14b330fdfd9d567f6379fe8e53554dd8aa35cf05dee94071c33e9a81b788",
-    "VERSION": "7b3ff271f1373cfb97e9e53349794e1450f3794e4c0788c54a2060c7596da821"
+    "Sources/RudderIntegrationSprig/Version.swift": "9f513bdb18cde42ccbf8bccec0e213d3747e7b8a5dc0c2e7fa8389835047fcde",
+    "VERSION": "9f6271951edca02e0c8a669a79930626717b77f0443ad8a327b93a52e4194829"
   },
   "package": "sprig",
   "policies": {
@@ -89,11 +89,11 @@
     }
   },
   "schemaVersion": 1,
-  "sourceCommit": "95d33a475376c2c76d7cf509eee1c35b5ae25196",
+  "sourceCommit": "faf51262d652a212a4742bccdbce16c488d9fb57",
   "sourceRepository": "rudderlabs/rudder-monorepo-swift",
   "targetClosure": [
     "RudderStackAnalytics",
     "RudderIntegrationSprig"
   ],
-  "version": "2.1.1"
+  "version": "2.1.2"
 }
